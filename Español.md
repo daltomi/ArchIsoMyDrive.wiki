@@ -86,8 +86,7 @@ El nombre del programa ArchIsoMyDrive es: `archisomydrv`
 
 Por defecto la interfaz está en inglés.
 
-Los catálogos de los lenguajes(*.po) se encuentran en  `locale` y deben ser
-copiados manualmente hacia `/usr/share/ArchIsoMyDrive/locale`
+Los catálogos de los lenguajes(*.po) se encuentran en  `locale`.
 
 ### Colaboración
 
