@@ -8,7 +8,7 @@ Sólo para GNU/Linux.
 
 <img src="https://github.com/daltomi/ArchIsoMyDrive/raw/master/screenshot/main.jpg"/>
 
-
+_(Las imágenes son ilustrativas, la interfáz gráfica de usuario se mostrará en español)_
 
 #### Características:
 
