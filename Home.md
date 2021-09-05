@@ -6,4 +6,4 @@ Obtenga más ayuda [aquí](https://github.com/daltomi/ArchIsoMyDrive/wiki/Espa%C
 
 🇺🇸 Welcome to the **ArchIsoMyDrive** wiki!
 
-Get more help here.
+Get more help [here](https://github.com/daltomi/ArchIsoMyDrive/wiki/English).
