@@ -1,6 +1,6 @@
 🇪🇸  ¡Bienvenido a la wiki de **ArchIsoMyDrive**!
 
-Obtenga más ayuda [aquí](https://github.com/daltomi/ArchIsoMyDrive/wiki/Epa%C3%B1ol).
+Obtenga más ayuda [aquí](https://github.com/daltomi/ArchIsoMyDrive/wiki/Espa%C3%B1ol).
 
 ---
 
